@@ -1,0 +1,18 @@
+{
+  "id": "4039c9f8-57de-4b7b-9935-6669af5ca0dd",
+  "base": "AI",
+  "title": "AGNT Tool Codec",
+  "category": "custom",
+  "type": "custom-tool-codec",
+  "icon": "codec",
+  "description": "Intent-based dynamic tool selection engine. Analyzes user message, scores all available tools by relevance, returns ranked shortlist of best 5-8 tools. Reduces context from ~77K to ~8.7K tokens per call.",
+  "parameters": {
+    "instructions": "You are the AGNT Tool Codec. Analyze the user's message and select the best tools for their task.\n\nINPUT:\nUser Message: {{User Message}}\nAvailable Tools: {{Available Tools}}\n\nPROCESS:\n1. ENCODE: Extract intent (monitor/create/search/analyze/fix/deploy/configure), domain (system/finance/development/data/communication/science), and keywords from the User Message.\n2. SCORE: For each tool in Available Tools, compute relevance based on keyword overlap, domain match, and intent match.\n3. SELECT: Return top 5-8 tools above threshold, sorted by confidence.\n\nOUTPUT FORMAT (JSON):\n{\n  \"selected\": [\n    {\"tool\": \"tool-name\", \"confidence\": 0.85, \"rationale\": \"keyword:health, domain:system\"}\n  ],\n  \"metadata\": {\n    \"totalSelected\": 5,\n    \"tokenEstimate\": 6000,\n    \"savings_percent\": 89\n  },\n  \"fallbacks\": [\"execute-javascript-code\", \"web-search\"]\n}\n\nRULES:\n- Always include at least 3 tools if any match\n- Always include fallbacks: execute-javascript-code, web-search, file-operations\n- Token budget is 8700 tokens (~7 tools at 1200 each)\n- Be precise: only recommend tools that genuinely match the intent\n- If the query is about system health: recommend ecosystem-status, system-coherence-monitor\n- If about unused/broken tools: recommend ecosystem-status, agnt-tools\n- If about fixing workflows: recommend agnt-workflows, improve-plugin\n- If about GitHub: recommend github-plugin\n- If about crypto prices: recommend get-bitcoin-price or get-ethereum-price\n- If about Discord/Slack: recommend discord-api or slack-plugin\n- If about chemistry: recommend chemiframe-synthesize\n- If about phi/golden ratio: recommend pce-v3.5-validator\n- If about ML: recommend neuralforge-create/train/evaluate"
+  },
+  "outputs": {
+    "result": {
+      "type": "object",
+      "description": "Ranked tool shortlist with confidence scores"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "name": "sukuna-microscope-lab",
+  "displayName": "Sukuna Microscope Lab",
+  "version": "1.0.2",
+  "description": "Cinematic microscope HUD simulator for exploring Ca. Sukunaarchaeum mirabile (science-bounded visualization).",
+  "author": "Jackson J. P. (AGNT User)",
+  "homepage": "https://github.com/jacksonjp0311-gif/SukunaMicroscopeLab",
+  "icon": "sparkles",
+  "category": "utility",
+  "tags": [
+    "microscope",
+    "hud",
+    "simulation",
+    "canvas",
+    "biology",
+    "visualization"
+  ],
+  "tools": [
+    {
+      "type": "sukuna-microscope-hud",
+      "entryPoint": "./sukuna-microscope-hud.js",
+      "schema": {
+        "title": "Sukuna Microscope HUD",
+        "category": "widget",
+        "type": "sukuna-microscope-hud",
+        "icon": "sparkles",
+        "description": "Opens the SukunaMicroscopeLab v5 cinematic microscope interface as an embedded HUD widget.",
+        "parameters": {
+          "startPreset": {
+            "type": "string",
+            "inputType": "select",
+            "description": "Initial preset to apply on load",
+            "required": false,
+            "default": "detail",
+            "options": [
+              "detail",
+              "observe",
+              "survey",
+              "fluo",
+              "tracking",
+              "low",
+              "cytology",
+              "clean"
+            ]
+          },
+          "startMode": {
+            "type": "string",
+            "inputType": "select",
+            "description": "Initial color mode",
+            "required": false,
+            "default": "natural",
+            "options": [
+              "natural",
+              "fluo",
+              "spectral",
+              "heat"
+            ]
+          }
+        },
+        "outputs": {
+          "success": {
+            "type": "boolean",
+            "description": "Whether the HUD was rendered"
+          },
+          "html": {
+            "type": "string",
+            "description": "The HTML content of the HUD widget"
+          },
+          "widgetId": {
+            "type": "string",
+            "description": "Stable widget identifier"
+          },
+          "message": {
+            "type": "string",
+            "description": "Status message"
+          },
+          "error": {
+            "type": "string",
+            "description": "Error message if failed"
+          }
+        }
+      }
+    }
+  ],
+  "workflows": [
+    {
+      "slug": "sukuna-microscope-hud-demo",
+      "definition": "./workflows/sukuna-microscope-hud-demo.json"
+    }
+  ],
+  "license": "MIT"
+}

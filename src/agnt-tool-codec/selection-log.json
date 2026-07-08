@@ -1,0 +1,3743 @@
+[
+  {
+    "ts": "2026-06-29T13:20:23.074Z",
+    "message": "check system health",
+    "selected": [
+      {
+        "tool": "ecosystem-status",
+        "score": 0.6499999999999999
+      },
+      {
+        "tool": "agentfold-health-snapshot",
+        "score": 0.6499999999999999
+      },
+      {
+        "tool": "cross-system-autevolver",
+        "score": 0.44999999999999996
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:21:01.694Z",
+    "message": "check system health",
+    "selected": [
+      {
+        "tool": "ecosystem-status",
+        "score": 0.9833333333333334
+      },
+      {
+        "tool": "agentfold-health-snapshot",
+        "score": 0.6499999999999999
+      },
+      {
+        "tool": "cross-system-autevolver",
+        "score": 0.44999999999999996
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:23:21.838Z",
+    "message": "i restarted is the codec working let me see the tool working in chat",
+    "selected": [
+      {
+        "tool": "tool-codec",
+        "score": 0.412
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.246
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.212
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.196
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.15
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.15
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.15
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:23:21.852Z",
+    "message": "i restarted is the codec working let me see the tool working in chat",
+    "selected": [
+      {
+        "tool": "tool-codec",
+        "score": 0.412
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.246
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.212
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.196
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.15
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.15
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.15
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:23:55.989Z",
+    "message": "i restarted is the codec working let me see the tool working in chat",
+    "selected": [
+      {
+        "tool": "tool-codec",
+        "score": 0.412
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.246
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.212
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.196
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.15
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.15
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.15
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:23:56.016Z",
+    "message": "i restarted is the codec working let me see the tool working in chat",
+    "selected": [
+      {
+        "tool": "tool-codec",
+        "score": 0.412
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.246
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.212
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.196
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.15
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.15
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.15
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:24:38.599Z",
+    "message": "is the codec working",
+    "selected": [
+      {
+        "tool": "tool-codec",
+        "score": 0.4
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.15
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.15
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.15
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.15
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.15
+      },
+      {
+        "tool": "neuralforge-evaluate",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:24:38.618Z",
+    "message": "is the codec working",
+    "selected": [
+      {
+        "tool": "tool-codec",
+        "score": 0.4
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.15
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.15
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.15
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.15
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.15
+      },
+      {
+        "tool": "neuralforge-evaluate",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:25:46.424Z",
+    "message": "test prompt i should see the gear in chat with that tool name on it",
+    "selected": [
+      {
+        "tool": "claude-agent",
+        "score": 0.255
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.238
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.221
+      },
+      {
+        "tool": "neuralforge-evaluate",
+        "score": 0.221
+      },
+      {
+        "tool": "seedance-api",
+        "score": 0.221
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.2
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.188
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.183
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:25:46.444Z",
+    "message": "test prompt i should see the gear in chat with that tool name on it",
+    "selected": [
+      {
+        "tool": "claude-agent",
+        "score": 0.255
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.238
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.221
+      },
+      {
+        "tool": "neuralforge-evaluate",
+        "score": 0.221
+      },
+      {
+        "tool": "seedance-api",
+        "score": 0.221
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.2
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.188
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.183
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:26:57.553Z",
+    "message": "Read backend/plugins/dev/agnt-tool-codec/selection-log.json and show me the most recent entry.",
+    "selected": [
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.429
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "evolution-sync-tool",
+        "score": 0.233
+      },
+      {
+        "tool": "fetch-tool",
+        "score": 0.213
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.212
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:26:57.567Z",
+    "message": "Read backend/plugins/dev/agnt-tool-codec/selection-log.json and show me the most recent entry.",
+    "selected": [
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.429
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "evolution-sync-tool",
+        "score": 0.233
+      },
+      {
+        "tool": "fetch-tool",
+        "score": 0.213
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.212
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:27:13.020Z",
+    "message": "Scan this page for anything with “workflow” in the text and list what you find.",
+    "selected": [
+      {
+        "tool": "web-scrape",
+        "score": 0.317
+      },
+      {
+        "tool": "web-search",
+        "score": 0.3
+      },
+      {
+        "tool": "facebook-api",
+        "score": 0.296
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.275
+      },
+      {
+        "tool": "firecrawl-plugin",
+        "score": 0.263
+      },
+      {
+        "tool": "query-data",
+        "score": 0.26
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.25
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.246
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:27:13.040Z",
+    "message": "Scan this page for anything with “workflow” in the text and list what you find.",
+    "selected": [
+      {
+        "tool": "web-scrape",
+        "score": 0.317
+      },
+      {
+        "tool": "web-search",
+        "score": 0.3
+      },
+      {
+        "tool": "facebook-api",
+        "score": 0.296
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.275
+      },
+      {
+        "tool": "firecrawl-plugin",
+        "score": 0.263
+      },
+      {
+        "tool": "query-data",
+        "score": 0.26
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.25
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.246
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:27:23.236Z",
+    "message": "⚠️ OpenAI Responses API Error: 400 Invalid schema for function 'ecosystem_status': 'select' is not valid under any of th",
+    "selected": [
+      {
+        "tool": "facebook-api",
+        "score": 0.55
+      },
+      {
+        "tool": "unsplash-api",
+        "score": 0.45
+      },
+      {
+        "tool": "aetherscop-afm",
+        "score": 0.383
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.366
+      },
+      {
+        "tool": "emergence-detect",
+        "score": 0.366
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:27:23.249Z",
+    "message": "⚠️ OpenAI Responses API Error: 400 Invalid schema for function 'ecosystem_status': 'select' is not valid under any of th",
+    "selected": [
+      {
+        "tool": "facebook-api",
+        "score": 0.55
+      },
+      {
+        "tool": "unsplash-api",
+        "score": 0.45
+      },
+      {
+        "tool": "aetherscop-afm",
+        "score": 0.383
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.366
+      },
+      {
+        "tool": "emergence-detect",
+        "score": 0.366
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:27:48.391Z",
+    "message": "whats this ⚠️ OpenAI Responses API Error: 400 Invalid schema for function 'ecosystem_status': 'select' is not valid unde",
+    "selected": [
+      {
+        "tool": "facebook-api",
+        "score": 0.55
+      },
+      {
+        "tool": "unsplash-api",
+        "score": 0.45
+      },
+      {
+        "tool": "aetherscop-afm",
+        "score": 0.383
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.366
+      },
+      {
+        "tool": "emergence-detect",
+        "score": 0.366
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:27:48.413Z",
+    "message": "whats this ⚠️ OpenAI Responses API Error: 400 Invalid schema for function 'ecosystem_status': 'select' is not valid unde",
+    "selected": [
+      {
+        "tool": "facebook-api",
+        "score": 0.55
+      },
+      {
+        "tool": "unsplash-api",
+        "score": 0.45
+      },
+      {
+        "tool": "aetherscop-afm",
+        "score": 0.383
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.366
+      },
+      {
+        "tool": "emergence-detect",
+        "score": 0.366
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:28:21.924Z",
+    "message": "Option 2 — Fix the tool schemas to be Responses API compliant let me see the codex work",
+    "selected": [
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-connect",
+        "score": 0.229
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.229
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.2
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.195
+      },
+      {
+        "tool": "fetch-tool",
+        "score": 0.195
+      },
+      {
+        "tool": "facebook-api",
+        "score": 0.183
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:28:21.939Z",
+    "message": "Option 2 — Fix the tool schemas to be Responses API compliant let me see the codex work",
+    "selected": [
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-connect",
+        "score": 0.229
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.229
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.2
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.195
+      },
+      {
+        "tool": "fetch-tool",
+        "score": 0.195
+      },
+      {
+        "tool": "facebook-api",
+        "score": 0.183
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:36:51.438Z",
+    "message": "show me the codec working in chat call a custom tool so i see the name on the gear tool call icon",
+    "selected": [
+      {
+        "tool": "tool-codec",
+        "score": 0.592
+      },
+      {
+        "tool": "fetch-tool",
+        "score": 0.333
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.302
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.3
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.18
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.175
+      },
+      {
+        "tool": "web-search",
+        "score": 0.15
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:36:51.460Z",
+    "message": "show me the codec working in chat call a custom tool so i see the name on the gear tool call icon",
+    "selected": [
+      {
+        "tool": "tool-codec",
+        "score": 0.592
+      },
+      {
+        "tool": "fetch-tool",
+        "score": 0.333
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.302
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.3
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.18
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.175
+      },
+      {
+        "tool": "web-search",
+        "score": 0.15
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:38:18.334Z",
+    "message": "is the codec working",
+    "selected": [
+      {
+        "tool": "agentfold-health-snapshot",
+        "score": 0.66
+      },
+      {
+        "tool": "cross-system-autevolver",
+        "score": 0.417
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.35
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 8400,
+    "staticTokenEstimate": 76800,
+    "savingsPercent": 89
+  },
+  {
+    "ts": "2026-06-29T13:39:39.120Z",
+    "message": "this is what i see i need to see th actual name \nexecute_custom_agnt_tool\nInput Parameters: it should be adaptive. still",
+    "selected": [
+      {
+        "tool": "fetch-tool",
+        "score": 0.442
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.4
+      },
+      {
+        "tool": "get-bitcoin-price",
+        "score": 0.4
+      },
+      {
+        "tool": "get-ethereum-price",
+        "score": 0.4
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "chucknorris-joke",
+        "score": 0.286
+      },
+      {
+        "tool": "web-search",
+        "score": 0.238
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.22
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:39:39.136Z",
+    "message": "this is what i see i need to see th actual name \nexecute_custom_agnt_tool\nInput Parameters: it should be adaptive. still",
+    "selected": [
+      {
+        "tool": "fetch-tool",
+        "score": 0.442
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.4
+      },
+      {
+        "tool": "get-bitcoin-price",
+        "score": 0.4
+      },
+      {
+        "tool": "get-ethereum-price",
+        "score": 0.4
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "chucknorris-joke",
+        "score": 0.286
+      },
+      {
+        "tool": "web-search",
+        "score": 0.238
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.22
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:40:53.328Z",
+    "message": "rehydrate and build me a dynamic UI use me codec and chain my tools and system tools together to expand your abilities a",
+    "selected": [
+      {
+        "tool": "agnt-tools",
+        "score": 0.78
+      },
+      {
+        "tool": "hydra-injector",
+        "score": 0.533
+      },
+      {
+        "tool": "cua-toolkit",
+        "score": 0.517
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.47
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.43
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.417
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.371
+      },
+      {
+        "tool": "google-slides-plugin",
+        "score": 0.371
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:40:53.362Z",
+    "message": "rehydrate and build me a dynamic UI use me codec and chain my tools and system tools together to expand your abilities a",
+    "selected": [
+      {
+        "tool": "agnt-tools",
+        "score": 0.78
+      },
+      {
+        "tool": "hydra-injector",
+        "score": 0.533
+      },
+      {
+        "tool": "cua-toolkit",
+        "score": 0.517
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.47
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.43
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.417
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.371
+      },
+      {
+        "tool": "google-slides-plugin",
+        "score": 0.371
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T13:43:50.304Z",
+    "message": "you got stuck keep going",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-29T13:43:50.323Z",
+    "message": "you got stuck keep going",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-29T13:45:23.124Z",
+    "message": "whats going on",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-29T13:45:23.134Z",
+    "message": "whats going on",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-29T13:46:21.453Z",
+    "message": "something is wrong",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-29T13:46:21.466Z",
+    "message": "something is wrong",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-29T13:46:49.512Z",
+    "message": "rehydrate and build me a dynamic UI use my codec and chain my tools and system tools together to expand your abilities and reach. be creative",
+    "selected": [
+      {
+        "tool": "agnt-tools",
+        "score": 0.78
+      },
+      {
+        "tool": "hydra-injector",
+        "score": 0.533
+      },
+      {
+        "tool": "cua-toolkit",
+        "score": 0.517
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.47
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.43
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.417
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.371
+      }
+    ],
+    "tokenEstimate": 8400,
+    "staticTokenEstimate": 76800,
+    "savingsPercent": 89
+  },
+  {
+    "ts": "2026-06-29T13:56:10.042Z",
+    "message": "holy shit",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-29T13:56:10.055Z",
+    "message": "holy shit",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-29T23:05:31.321Z",
+    "message": "analyze this and understand this C:\\Users\\jacks\\OneDrive\\Desktop\\SymTorch",
+    "selected": [
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.433
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.393
+      },
+      {
+        "tool": "query-data",
+        "score": 0.38
+      },
+      {
+        "tool": "web-scrape",
+        "score": 0.377
+      },
+      {
+        "tool": "calculator-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "firecrawl-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "lssao-capability-calc",
+        "score": 0.35
+      },
+      {
+        "tool": "lssao-spc-analyze",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T23:05:31.338Z",
+    "message": "analyze this and understand this C:\\Users\\jacks\\OneDrive\\Desktop\\SymTorch",
+    "selected": [
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.433
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.393
+      },
+      {
+        "tool": "query-data",
+        "score": 0.38
+      },
+      {
+        "tool": "web-scrape",
+        "score": 0.377
+      },
+      {
+        "tool": "calculator-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "firecrawl-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "lssao-capability-calc",
+        "score": 0.35
+      },
+      {
+        "tool": "lssao-spc-analyze",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T23:12:43.646Z",
+    "message": "build me the road map to evolve this even further to production grade with GPU as well",
+    "selected": [
+      {
+        "tool": "github-plugin",
+        "score": 0.387
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.383
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.35
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.35
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.35
+      },
+      {
+        "tool": "figma-mcp",
+        "score": 0.35
+      },
+      {
+        "tool": "seedance-api",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T23:12:43.661Z",
+    "message": "build me the road map to evolve this even further to production grade with GPU as well",
+    "selected": [
+      {
+        "tool": "github-plugin",
+        "score": 0.387
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.383
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.35
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.35
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.35
+      },
+      {
+        "tool": "figma-mcp",
+        "score": 0.35
+      },
+      {
+        "tool": "seedance-api",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-29T23:14:41.530Z",
+    "message": "continue",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-29T23:14:41.544Z",
+    "message": "continue",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T01:43:35.566Z",
+    "message": "what do you think about this repo",
+    "selected": [
+      {
+        "tool": "file-operations",
+        "score": 0.167
+      }
+    ],
+    "tokenEstimate": 1200
+  },
+  {
+    "ts": "2026-06-30T01:43:35.587Z",
+    "message": "what do you think about this repo",
+    "selected": [
+      {
+        "tool": "file-operations",
+        "score": 0.167
+      }
+    ],
+    "tokenEstimate": 1200
+  },
+  {
+    "ts": "2026-06-30T01:46:59.791Z",
+    "message": "thats a big bet",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T01:46:59.813Z",
+    "message": "thats a big bet",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T01:51:49.922Z",
+    "message": "analyze this and give me the GPU evolution plan and what to do next no annie or agnt ref or integrations.",
+    "selected": [
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.436
+      },
+      {
+        "tool": "query-data",
+        "score": 0.41
+      },
+      {
+        "tool": "web-scrape",
+        "score": 0.405
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.382
+      },
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.356
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "calculator-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "firecrawl-plugin",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T01:51:49.944Z",
+    "message": "analyze this and give me the GPU evolution plan and what to do next no annie or agnt ref or integrations.",
+    "selected": [
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.436
+      },
+      {
+        "tool": "query-data",
+        "score": 0.41
+      },
+      {
+        "tool": "web-scrape",
+        "score": 0.405
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.382
+      },
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.356
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "calculator-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "firecrawl-plugin",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T01:54:21.361Z",
+    "message": "what do you think using agents in chat like edge would look like. do you think a AGNT chat box is worth it. How could we",
+    "selected": [
+      {
+        "tool": "agnt-chat",
+        "score": 0.842
+      },
+      {
+        "tool": "gmail-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "calendly-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "chucknorris-joke",
+        "score": 0.35
+      },
+      {
+        "tool": "facebook-api",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.325
+      },
+      {
+        "tool": "web-search",
+        "score": 0.275
+      },
+      {
+        "tool": "open-url-native",
+        "score": 0.267
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T01:54:21.386Z",
+    "message": "what do you think using agents in chat like edge would look like. do you think a AGNT chat box is worth it. How could we",
+    "selected": [
+      {
+        "tool": "agnt-chat",
+        "score": 0.842
+      },
+      {
+        "tool": "gmail-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "calendly-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "chucknorris-joke",
+        "score": 0.35
+      },
+      {
+        "tool": "facebook-api",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.325
+      },
+      {
+        "tool": "web-search",
+        "score": 0.275
+      },
+      {
+        "tool": "open-url-native",
+        "score": 0.267
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T01:55:27.742Z",
+    "message": "this should interconnect to AGNT right? like the chat syncs and api is pulled from here?",
+    "selected": [
+      {
+        "tool": "agnt-connect",
+        "score": 0.429
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.329
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.305
+      },
+      {
+        "tool": "unsplash-api",
+        "score": 0.217
+      },
+      {
+        "tool": "atlas-cloud",
+        "score": 0.2
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.196
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.193
+      },
+      {
+        "tool": "neuralforge-evaluate",
+        "score": 0.193
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T01:55:27.759Z",
+    "message": "this should interconnect to AGNT right? like the chat syncs and api is pulled from here?",
+    "selected": [
+      {
+        "tool": "agnt-connect",
+        "score": 0.429
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.329
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.305
+      },
+      {
+        "tool": "unsplash-api",
+        "score": 0.217
+      },
+      {
+        "tool": "atlas-cloud",
+        "score": 0.2
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.196
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.193
+      },
+      {
+        "tool": "neuralforge-evaluate",
+        "score": 0.193
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T01:56:59.603Z",
+    "message": "i will be able to do this with symtorch",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T01:56:59.622Z",
+    "message": "i will be able to do this with symtorch",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:02:45.951Z",
+    "message": "assess the system. i want to get this working again this plug in Chat Actions Strip\n[chat-actions-strip]\nReturns an AGNT",
+    "selected": [
+      {
+        "tool": "agnt-chat",
+        "score": 0.785
+      },
+      {
+        "tool": "cross-system-autevolver",
+        "score": 0.373
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.338
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.33
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.327
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.289
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.26
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T02:02:45.966Z",
+    "message": "assess the system. i want to get this working again this plug in Chat Actions Strip\n[chat-actions-strip]\nReturns an AGNT",
+    "selected": [
+      {
+        "tool": "agnt-chat",
+        "score": 0.785
+      },
+      {
+        "tool": "cross-system-autevolver",
+        "score": 0.373
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.338
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.33
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.327
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.289
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.26
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T02:10:36.858Z",
+    "message": "what happened did you figure out the issue",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:10:36.872Z",
+    "message": "what happened did you figure out the issue",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:11:08.209Z",
+    "message": "what happened did you figure out the issue",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:11:08.231Z",
+    "message": "what happened did you figure out the issue",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:11:42.274Z",
+    "message": "what happened did you figure out the issue",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:11:42.291Z",
+    "message": "what happened did you figure out the issue",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:13:03.273Z",
+    "message": "fix this not here",
+    "selected": [
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.2
+      }
+    ],
+    "tokenEstimate": 1200
+  },
+  {
+    "ts": "2026-06-30T02:13:03.289Z",
+    "message": "fix this not here",
+    "selected": [
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.2
+      }
+    ],
+    "tokenEstimate": 1200
+  },
+  {
+    "ts": "2026-06-30T02:13:27.936Z",
+    "message": "execute and fix this",
+    "selected": [
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.36
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.28
+      }
+    ],
+    "tokenEstimate": 2400
+  },
+  {
+    "ts": "2026-06-30T02:13:27.950Z",
+    "message": "execute and fix this",
+    "selected": [
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.36
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.28
+      }
+    ],
+    "tokenEstimate": 2400
+  },
+  {
+    "ts": "2026-06-30T02:13:40.195Z",
+    "message": "your not using the tools",
+    "selected": [
+      {
+        "tool": "ecosystem-status",
+        "score": 0.354
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.317
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.294
+      },
+      {
+        "tool": "asf-inline-run",
+        "score": 0.2
+      },
+      {
+        "tool": "tessera-anomaly-detect",
+        "score": 0.188
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T02:13:40.213Z",
+    "message": "your not using the tools",
+    "selected": [
+      {
+        "tool": "ecosystem-status",
+        "score": 0.354
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.317
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.294
+      },
+      {
+        "tool": "asf-inline-run",
+        "score": 0.2
+      },
+      {
+        "tool": "tessera-anomaly-detect",
+        "score": 0.188
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T02:14:23.408Z",
+    "message": "i got an issue the openai tools arent working in chat",
+    "selected": [
+      {
+        "tool": "ecosystem-status",
+        "score": 0.259
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.221
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.221
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.205
+      },
+      {
+        "tool": "asf-inline-run",
+        "score": 0.2
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.199
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T02:14:23.421Z",
+    "message": "i got an issue the openai tools arent working in chat",
+    "selected": [
+      {
+        "tool": "ecosystem-status",
+        "score": 0.259
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.221
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.221
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.205
+      },
+      {
+        "tool": "asf-inline-run",
+        "score": 0.2
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.199
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T02:19:04.051Z",
+    "message": "do this get my bar running again Perfect—let's execute a direct fix. Here’s how I’ll proceed:\n\nGoal: Make the Chat Actio",
+    "selected": [
+      {
+        "tool": "tool-codec",
+        "score": 1
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 1
+      },
+      {
+        "tool": "fetch-tool",
+        "score": 1
+      },
+      {
+        "tool": "firecrawl-plugin",
+        "score": 0.821
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.775
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.702
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.701
+      },
+      {
+        "tool": "agnt-connect",
+        "score": 0.7
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T02:19:04.073Z",
+    "message": "do this get my bar running again Perfect—let's execute a direct fix. Here’s how I’ll proceed:\n\nGoal: Make the Chat Actio",
+    "selected": [
+      {
+        "tool": "tool-codec",
+        "score": 1
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 1
+      },
+      {
+        "tool": "fetch-tool",
+        "score": 1
+      },
+      {
+        "tool": "firecrawl-plugin",
+        "score": 0.821
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.775
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.702
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.701
+      },
+      {
+        "tool": "agnt-connect",
+        "score": 0.7
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T02:29:37.808Z",
+    "message": "analyze the system",
+    "selected": [
+      {
+        "tool": "cross-system-autevolver",
+        "score": 0.6
+      },
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.483
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.45
+      },
+      {
+        "tool": "web-scrape",
+        "score": 0.35
+      },
+      {
+        "tool": "query-data",
+        "score": 0.35
+      },
+      {
+        "tool": "calculator-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "firecrawl-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T02:29:37.824Z",
+    "message": "analyze the system",
+    "selected": [
+      {
+        "tool": "cross-system-autevolver",
+        "score": 0.6
+      },
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.483
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.45
+      },
+      {
+        "tool": "web-scrape",
+        "score": 0.35
+      },
+      {
+        "tool": "query-data",
+        "score": 0.35
+      },
+      {
+        "tool": "calculator-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "firecrawl-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T02:29:59.047Z",
+    "message": "continue and figure this out",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:29:59.059Z",
+    "message": "continue and figure this out",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:30:22.020Z",
+    "message": "your hanging try again",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:30:22.037Z",
+    "message": "your hanging try again",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:34:37.657Z",
+    "message": "execute this 🔴 Critical Issues\nMonitoring workflows are \"data dumps\" — 11 system monitoring workflows just write raw AP",
+    "selected": [
+      {
+        "tool": "tool-codec",
+        "score": 1
+      },
+      {
+        "tool": "tessera-anomaly-detect",
+        "score": 0.822
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.809
+      },
+      {
+        "tool": "lssao-flow-analyze",
+        "score": 0.722
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.709
+      },
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.709
+      },
+      {
+        "tool": "coding-telemetry",
+        "score": 0.655
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.626
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T02:34:37.677Z",
+    "message": "execute this 🔴 Critical Issues\nMonitoring workflows are \"data dumps\" — 11 system monitoring workflows just write raw AP",
+    "selected": [
+      {
+        "tool": "tool-codec",
+        "score": 1
+      },
+      {
+        "tool": "tessera-anomaly-detect",
+        "score": 0.822
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.809
+      },
+      {
+        "tool": "lssao-flow-analyze",
+        "score": 0.722
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.709
+      },
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.709
+      },
+      {
+        "tool": "coding-telemetry",
+        "score": 0.655
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.626
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T02:34:52.429Z",
+    "message": "why is this so difficult",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:34:52.457Z",
+    "message": "why is this so difficult",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:41:03.258Z",
+    "message": "ok continue",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:41:03.270Z",
+    "message": "ok continue",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T02:48:59.748Z",
+    "message": "analyze this deeply C:\\Users\\jacks\\OneDrive\\Desktop\\SymTorch",
+    "selected": [
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.4
+      },
+      {
+        "tool": "web-scrape",
+        "score": 0.35
+      },
+      {
+        "tool": "query-data",
+        "score": 0.35
+      },
+      {
+        "tool": "calculator-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "firecrawl-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "lssao-capability-calc",
+        "score": 0.35
+      },
+      {
+        "tool": "lssao-spc-analyze",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T02:48:59.764Z",
+    "message": "analyze this deeply C:\\Users\\jacks\\OneDrive\\Desktop\\SymTorch",
+    "selected": [
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.4
+      },
+      {
+        "tool": "web-scrape",
+        "score": 0.35
+      },
+      {
+        "tool": "query-data",
+        "score": 0.35
+      },
+      {
+        "tool": "calculator-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "firecrawl-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "lssao-capability-calc",
+        "score": 0.35
+      },
+      {
+        "tool": "lssao-spc-analyze",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:02:36.529Z",
+    "message": "analyze it again",
+    "selected": [
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.733
+      },
+      {
+        "tool": "web-scrape",
+        "score": 0.35
+      },
+      {
+        "tool": "query-data",
+        "score": 0.35
+      },
+      {
+        "tool": "calculator-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "firecrawl-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "lssao-capability-calc",
+        "score": 0.35
+      },
+      {
+        "tool": "lssao-spc-analyze",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:02:36.550Z",
+    "message": "analyze it again",
+    "selected": [
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.733
+      },
+      {
+        "tool": "web-scrape",
+        "score": 0.35
+      },
+      {
+        "tool": "query-data",
+        "score": 0.35
+      },
+      {
+        "tool": "calculator-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "firecrawl-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "lssao-capability-calc",
+        "score": 0.35
+      },
+      {
+        "tool": "lssao-spc-analyze",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:04:27.688Z",
+    "message": "I want to improve and fix AGNT. give me a path forward",
+    "selected": [
+      {
+        "tool": "improve-plugin",
+        "score": 0.25
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.23
+      },
+      {
+        "tool": "agnt-connect",
+        "score": 0.183
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.155
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 6000
+  },
+  {
+    "ts": "2026-06-30T03:04:27.703Z",
+    "message": "I want to improve and fix AGNT. give me a path forward",
+    "selected": [
+      {
+        "tool": "improve-plugin",
+        "score": 0.25
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.23
+      },
+      {
+        "tool": "agnt-connect",
+        "score": 0.183
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.155
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 6000
+  },
+  {
+    "ts": "2026-06-30T03:05:57.105Z",
+    "message": "evolve the repo and push to github",
+    "selected": [
+      {
+        "tool": "github-plugin",
+        "score": 0.788
+      },
+      {
+        "tool": "atlas-cloud",
+        "score": 0.4
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.295
+      },
+      {
+        "tool": "improve-plugin",
+        "score": 0.275
+      },
+      {
+        "tool": "neuralforge-evaluate",
+        "score": 0.193
+      },
+      {
+        "tool": "coding-telemetry",
+        "score": 0.183
+      },
+      {
+        "tool": "agnt-connect",
+        "score": 0.183
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.18
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:05:57.117Z",
+    "message": "evolve the repo and push to github",
+    "selected": [
+      {
+        "tool": "github-plugin",
+        "score": 0.788
+      },
+      {
+        "tool": "atlas-cloud",
+        "score": 0.4
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.295
+      },
+      {
+        "tool": "improve-plugin",
+        "score": 0.275
+      },
+      {
+        "tool": "neuralforge-evaluate",
+        "score": 0.193
+      },
+      {
+        "tool": "coding-telemetry",
+        "score": 0.183
+      },
+      {
+        "tool": "agnt-connect",
+        "score": 0.183
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.18
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:19:22.722Z",
+    "message": "commit error 🔥 SymTorch Deep Analysis\nOverview\nSymTorch is a TypeScript-native neuro-symbolic framework that fuses a Py",
+    "selected": [
+      {
+        "tool": "neuralforge-create",
+        "score": 1
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 1
+      },
+      {
+        "tool": "neuralforge-evaluate",
+        "score": 1
+      },
+      {
+        "tool": "tessera-anomaly-detect",
+        "score": 1
+      },
+      {
+        "tool": "cua-toolkit",
+        "score": 1
+      },
+      {
+        "tool": "claude-agent",
+        "score": 1
+      },
+      {
+        "tool": "agent-trajectory-log",
+        "score": 1
+      },
+      {
+        "tool": "evolution-sync-tool",
+        "score": 0.951
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:19:22.749Z",
+    "message": "commit error 🔥 SymTorch Deep Analysis\nOverview\nSymTorch is a TypeScript-native neuro-symbolic framework that fuses a Py",
+    "selected": [
+      {
+        "tool": "neuralforge-create",
+        "score": 1
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 1
+      },
+      {
+        "tool": "neuralforge-evaluate",
+        "score": 1
+      },
+      {
+        "tool": "tessera-anomaly-detect",
+        "score": 1
+      },
+      {
+        "tool": "cua-toolkit",
+        "score": 1
+      },
+      {
+        "tool": "claude-agent",
+        "score": 1
+      },
+      {
+        "tool": "agent-trajectory-log",
+        "score": 1
+      },
+      {
+        "tool": "evolution-sync-tool",
+        "score": 0.951
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:19:52.480Z",
+    "message": "commit error",
+    "selected": [
+      {
+        "tool": "github-plugin",
+        "score": 0.25
+      }
+    ],
+    "tokenEstimate": 1200
+  },
+  {
+    "ts": "2026-06-30T03:19:52.493Z",
+    "message": "commit error",
+    "selected": [
+      {
+        "tool": "github-plugin",
+        "score": 0.25
+      }
+    ],
+    "tokenEstimate": 1200
+  },
+  {
+    "ts": "2026-06-30T03:24:51.891Z",
+    "message": "continue",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T03:24:51.906Z",
+    "message": "continue",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T03:33:12.961Z",
+    "message": "Run pnpm install --frozen-lockfile\nScope: all 11 workspace projects\n? Verifying lockfile against supply-chain policies (",
+    "selected": [
+      {
+        "tool": "github-plugin",
+        "score": 0.425
+      },
+      {
+        "tool": "atlas-cloud",
+        "score": 0.35
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.31
+      },
+      {
+        "tool": "cua-toolkit",
+        "score": 0.29
+      },
+      {
+        "tool": "asf-inline-run",
+        "score": 0.275
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.217
+      },
+      {
+        "tool": "agnt-connect",
+        "score": 0.217
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.19
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:33:12.993Z",
+    "message": "Run pnpm install --frozen-lockfile\nScope: all 11 workspace projects\n? Verifying lockfile against supply-chain policies (",
+    "selected": [
+      {
+        "tool": "github-plugin",
+        "score": 0.425
+      },
+      {
+        "tool": "atlas-cloud",
+        "score": 0.35
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.31
+      },
+      {
+        "tool": "cua-toolkit",
+        "score": 0.29
+      },
+      {
+        "tool": "asf-inline-run",
+        "score": 0.275
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.217
+      },
+      {
+        "tool": "agnt-connect",
+        "score": 0.217
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.19
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:38:14.699Z",
+    "message": "Annotations\n1 error and 1 warning\nbuild-test\nfailed 1 minute ago in 18s\nSearch logs\n1s\n1s\n1s\n3s\n0s\n3s\n2s\n2s\n1s\n1s\n1s\n1s\n",
+    "selected": [
+      {
+        "tool": "open-url-native",
+        "score": 0.403
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.37
+      },
+      {
+        "tool": "web-search",
+        "score": 0.353
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "unsplash-api",
+        "score": 0.282
+      },
+      {
+        "tool": "query-data",
+        "score": 0.276
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.26
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.243
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:38:14.717Z",
+    "message": "Annotations\n1 error and 1 warning\nbuild-test\nfailed 1 minute ago in 18s\nSearch logs\n1s\n1s\n1s\n3s\n0s\n3s\n2s\n2s\n1s\n1s\n1s\n1s\n",
+    "selected": [
+      {
+        "tool": "open-url-native",
+        "score": 0.403
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.37
+      },
+      {
+        "tool": "web-search",
+        "score": 0.353
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "unsplash-api",
+        "score": 0.282
+      },
+      {
+        "tool": "query-data",
+        "score": 0.276
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.26
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.243
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:45:08.915Z",
+    "message": "now this is taking way too long Run pnpm exec playwright install --only-shell chromium\nDownloading Chromium Headless She",
+    "selected": [
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.43
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.393
+      },
+      {
+        "tool": "seedance-api",
+        "score": 0.387
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.35
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.35
+      },
+      {
+        "tool": "figma-mcp",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:45:08.931Z",
+    "message": "now this is taking way too long Run pnpm exec playwright install --only-shell chromium\nDownloading Chromium Headless She",
+    "selected": [
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.43
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.393
+      },
+      {
+        "tool": "seedance-api",
+        "score": 0.387
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.35
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.35
+      },
+      {
+        "tool": "figma-mcp",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:46:47.127Z",
+    "message": "push did not work",
+    "selected": [
+      {
+        "tool": "github-plugin",
+        "score": 0.45
+      },
+      {
+        "tool": "evolution-sync-tool",
+        "score": 0.25
+      },
+      {
+        "tool": "atlas-cloud",
+        "score": 0.2
+      }
+    ],
+    "tokenEstimate": 3600
+  },
+  {
+    "ts": "2026-06-30T03:46:47.143Z",
+    "message": "push did not work",
+    "selected": [
+      {
+        "tool": "github-plugin",
+        "score": 0.45
+      },
+      {
+        "tool": "evolution-sync-tool",
+        "score": 0.25
+      },
+      {
+        "tool": "atlas-cloud",
+        "score": 0.2
+      }
+    ],
+    "tokenEstimate": 3600
+  },
+  {
+    "ts": "2026-06-30T03:48:17.461Z",
+    "message": "Run pnpm exec playwright install --only-shell chromium\n  \nDownloading Chromium Headless Shell 138.0.7204.15 (playwright ",
+    "selected": [
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.43
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.393
+      },
+      {
+        "tool": "seedance-api",
+        "score": 0.387
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.358
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.35
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.35
+      },
+      {
+        "tool": "figma-mcp",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:48:17.478Z",
+    "message": "Run pnpm exec playwright install --only-shell chromium\n  \nDownloading Chromium Headless Shell 138.0.7204.15 (playwright ",
+    "selected": [
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.43
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.393
+      },
+      {
+        "tool": "seedance-api",
+        "score": 0.387
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.358
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.35
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.35
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.35
+      },
+      {
+        "tool": "figma-mcp",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:49:41.102Z",
+    "message": "push it",
+    "selected": [
+      {
+        "tool": "github-plugin",
+        "score": 0.7
+      },
+      {
+        "tool": "evolution-sync-tool",
+        "score": 0.5
+      },
+      {
+        "tool": "atlas-cloud",
+        "score": 0.2
+      }
+    ],
+    "tokenEstimate": 3600
+  },
+  {
+    "ts": "2026-06-30T03:49:41.119Z",
+    "message": "push it",
+    "selected": [
+      {
+        "tool": "github-plugin",
+        "score": 0.7
+      },
+      {
+        "tool": "evolution-sync-tool",
+        "score": 0.5
+      },
+      {
+        "tool": "atlas-cloud",
+        "score": 0.2
+      }
+    ],
+    "tokenEstimate": 3600
+  },
+  {
+    "ts": "2026-06-30T03:51:13.209Z",
+    "message": "its still hangs on the download is it because i use windows and not linux",
+    "selected": [
+      {
+        "tool": "cua-toolkit",
+        "score": 0.217
+      },
+      {
+        "tool": "unsplash-api",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 2400
+  },
+  {
+    "ts": "2026-06-30T03:51:13.224Z",
+    "message": "its still hangs on the download is it because i use windows and not linux",
+    "selected": [
+      {
+        "tool": "cua-toolkit",
+        "score": 0.217
+      },
+      {
+        "tool": "unsplash-api",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 2400
+  },
+  {
+    "ts": "2026-06-30T03:54:32.517Z",
+    "message": "begin go down the list",
+    "selected": [
+      {
+        "tool": "web-search",
+        "score": 0.238
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.22
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.204
+      },
+      {
+        "tool": "web-scrape",
+        "score": 0.2
+      },
+      {
+        "tool": "query-data",
+        "score": 0.2
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.2
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.2
+      },
+      {
+        "tool": "get-bitcoin-price",
+        "score": 0.2
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T03:54:32.534Z",
+    "message": "begin go down the list",
+    "selected": [
+      {
+        "tool": "web-search",
+        "score": 0.238
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.22
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.204
+      },
+      {
+        "tool": "web-scrape",
+        "score": 0.2
+      },
+      {
+        "tool": "query-data",
+        "score": 0.2
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.2
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.2
+      },
+      {
+        "tool": "get-bitcoin-price",
+        "score": 0.2
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T04:04:19.298Z",
+    "message": "I want a new widget that tracks annie and the quirky things she says and puts them into a sticknote board i can move aro",
+    "selected": [
+      {
+        "tool": "atlas-cloud",
+        "score": 0.3
+      },
+      {
+        "tool": "evolution-sync-tool",
+        "score": 0.267
+      },
+      {
+        "tool": "coding-telemetry",
+        "score": 0.267
+      },
+      {
+        "tool": "agent-trajectory-log",
+        "score": 0.267
+      },
+      {
+        "tool": "emergence-detect",
+        "score": 0.233
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.2
+      },
+      {
+        "tool": "agnt-workflows",
+        "score": 0.2
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.2
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T04:05:37.367Z",
+    "message": "this worked wonderful",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T04:05:37.381Z",
+    "message": "this worked wonderful",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T04:10:17.500Z",
+    "message": "begin phase 2 and task it out with create and run goal again that worked well",
+    "selected": [
+      {
+        "tool": "agnt-goals",
+        "score": 0.444
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.414
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.353
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.34
+      },
+      {
+        "tool": "google-slides-plugin",
+        "score": 0.329
+      },
+      {
+        "tool": "dice-roller",
+        "score": 0.313
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.305
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.286
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T04:10:17.518Z",
+    "message": "begin phase 2 and task it out with create and run goal again that worked well",
+    "selected": [
+      {
+        "tool": "agnt-goals",
+        "score": 0.444
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.414
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.353
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.34
+      },
+      {
+        "tool": "google-slides-plugin",
+        "score": 0.329
+      },
+      {
+        "tool": "dice-roller",
+        "score": 0.313
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.305
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.286
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T04:13:19.457Z",
+    "message": "⚙️\ncreate_and_run_goal this tool can you make the box bigger and easier to see that is all fit it to the width of where ",
+    "selected": [
+      {
+        "tool": "neuralforge-create",
+        "score": 0.526
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.498
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.49
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.417
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.417
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.4
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.39
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.387
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T04:13:19.471Z",
+    "message": "⚙️\ncreate_and_run_goal this tool can you make the box bigger and easier to see that is all fit it to the width of where ",
+    "selected": [
+      {
+        "tool": "neuralforge-create",
+        "score": 0.526
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.498
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.49
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.417
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.417
+      },
+      {
+        "tool": "agnt-chat",
+        "score": 0.4
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.39
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.387
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T04:20:17.945Z",
+    "message": "can you run a create_and_run_goal to finish this. enlist koder kai",
+    "selected": [
+      {
+        "tool": "neuralforge-create",
+        "score": 0.414
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.39
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.373
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.326
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.305
+      },
+      {
+        "tool": "google-slides-plugin",
+        "score": 0.286
+      },
+      {
+        "tool": "asf-inline-run",
+        "score": 0.275
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.243
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T04:20:17.962Z",
+    "message": "can you run a create_and_run_goal to finish this. enlist koder kai",
+    "selected": [
+      {
+        "tool": "neuralforge-create",
+        "score": 0.414
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.39
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.373
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.326
+      },
+      {
+        "tool": "agnt-agents",
+        "score": 0.305
+      },
+      {
+        "tool": "google-slides-plugin",
+        "score": 0.286
+      },
+      {
+        "tool": "asf-inline-run",
+        "score": 0.275
+      },
+      {
+        "tool": "google-sheets-plugin",
+        "score": 0.243
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T04:22:52.386Z",
+    "message": "use koder kai create and run goal to find create solutions to getting access to the sand box, build a bridge we need one",
+    "selected": [
+      {
+        "tool": "neuralforge-create",
+        "score": 0.702
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.532
+      },
+      {
+        "tool": "cua-toolkit",
+        "score": 0.517
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.46
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.417
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.37
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.36
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T04:22:52.401Z",
+    "message": "use koder kai create and run goal to find create solutions to getting access to the sand box, build a bridge we need one",
+    "selected": [
+      {
+        "tool": "neuralforge-create",
+        "score": 0.702
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.532
+      },
+      {
+        "tool": "cua-toolkit",
+        "score": 0.517
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.46
+      },
+      {
+        "tool": "claude-agent",
+        "score": 0.417
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.37
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.36
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T04:30:44.756Z",
+    "message": "did it work test it",
+    "selected": [
+      {
+        "tool": "neuralforge-evaluate",
+        "score": 0.4
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.15
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.15
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.15
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.15
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.15
+      },
+      {
+        "tool": "figma-mcp",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T04:30:44.769Z",
+    "message": "did it work test it",
+    "selected": [
+      {
+        "tool": "neuralforge-evaluate",
+        "score": 0.4
+      },
+      {
+        "tool": "execute-javascript-code",
+        "score": 0.15
+      },
+      {
+        "tool": "file-operations",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-tools",
+        "score": 0.15
+      },
+      {
+        "tool": "github-plugin",
+        "score": 0.15
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.15
+      },
+      {
+        "tool": "neuralforge-train",
+        "score": 0.15
+      },
+      {
+        "tool": "figma-mcp",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T04:37:53.965Z",
+    "message": "what happened use a goal koder kai to do this",
+    "selected": [
+      {
+        "tool": "cua-toolkit",
+        "score": 0.233
+      }
+    ],
+    "tokenEstimate": 1200
+  },
+  {
+    "ts": "2026-06-30T04:37:53.982Z",
+    "message": "what happened use a goal koder kai to do this",
+    "selected": [
+      {
+        "tool": "cua-toolkit",
+        "score": 0.233
+      }
+    ],
+    "tokenEstimate": 1200
+  },
+  {
+    "ts": "2026-06-30T04:40:52.401Z",
+    "message": "what does this mean",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T04:40:52.415Z",
+    "message": "what does this mean",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T04:43:04.602Z",
+    "message": "move to phase 2 and start a goal with koder kai to do this",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T04:43:04.614Z",
+    "message": "move to phase 2 and start a goal with koder kai to do this",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T04:45:39.939Z",
+    "message": "move to phase 2 and start a goal with koder kai to do this",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T04:45:39.953Z",
+    "message": "move to phase 2 and start a goal with koder kai to do this",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T04:46:35.226Z",
+    "message": "what is an agnt sub system",
+    "selected": [
+      {
+        "tool": "cross-system-autevolver",
+        "score": 0.317
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.204
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-connect",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 4800
+  },
+  {
+    "ts": "2026-06-30T04:46:35.254Z",
+    "message": "what is an agnt sub system",
+    "selected": [
+      {
+        "tool": "cross-system-autevolver",
+        "score": 0.317
+      },
+      {
+        "tool": "ecosystem-status",
+        "score": 0.204
+      },
+      {
+        "tool": "tool-codec",
+        "score": 0.15
+      },
+      {
+        "tool": "agnt-connect",
+        "score": 0.15
+      }
+    ],
+    "tokenEstimate": 4800
+  },
+  {
+    "ts": "2026-06-30T04:47:11.350Z",
+    "message": "what happened use a goal koder kai to do this",
+    "selected": [
+      {
+        "tool": "cua-toolkit",
+        "score": 0.233
+      }
+    ],
+    "tokenEstimate": 1200
+  },
+  {
+    "ts": "2026-06-30T04:47:11.363Z",
+    "message": "what happened use a goal koder kai to do this",
+    "selected": [
+      {
+        "tool": "cua-toolkit",
+        "score": 0.233
+      }
+    ],
+    "tokenEstimate": 1200
+  },
+  {
+    "ts": "2026-06-30T04:48:00.636Z",
+    "message": "i want to adjust the goal box in chat to be bigger can you create a goal to do this with koder kai",
+    "selected": [
+      {
+        "tool": "agnt-chat",
+        "score": 0.567
+      },
+      {
+        "tool": "telegram-api",
+        "score": 0.438
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.393
+      },
+      {
+        "tool": "discord-api",
+        "score": 0.383
+      },
+      {
+        "tool": "facebook-api",
+        "score": 0.383
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.38
+      },
+      {
+        "tool": "gmail-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "elevenlabs-tts",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T04:48:00.649Z",
+    "message": "i want to adjust the goal box in chat to be bigger can you create a goal to do this with koder kai",
+    "selected": [
+      {
+        "tool": "agnt-chat",
+        "score": 0.567
+      },
+      {
+        "tool": "telegram-api",
+        "score": 0.438
+      },
+      {
+        "tool": "neuralforge-create",
+        "score": 0.393
+      },
+      {
+        "tool": "discord-api",
+        "score": 0.383
+      },
+      {
+        "tool": "facebook-api",
+        "score": 0.383
+      },
+      {
+        "tool": "agnt-goals",
+        "score": 0.38
+      },
+      {
+        "tool": "gmail-plugin",
+        "score": 0.35
+      },
+      {
+        "tool": "elevenlabs-tts",
+        "score": 0.35
+      }
+    ],
+    "tokenEstimate": 9600
+  },
+  {
+    "ts": "2026-06-30T04:49:35.329Z",
+    "message": "is this useful",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T04:49:35.346Z",
+    "message": "is this useful",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T04:50:54.681Z",
+    "message": "yes run a koder kai goal to do these four items",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T04:50:54.696Z",
+    "message": "yes run a koder kai goal to do these four items",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T04:58:24.827Z",
+    "message": "is it stuck",
+    "selected": [],
+    "tokenEstimate": 0
+  },
+  {
+    "ts": "2026-06-30T04:58:24.849Z",
+    "message": "is it stuck",
+    "selected": [],
+    "tokenEstimate": 0
+  }
+]

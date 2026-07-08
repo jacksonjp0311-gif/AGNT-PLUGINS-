@@ -1,0 +1,33 @@
+{
+  "_format": "agnt-workflow",
+  "_version": "1.0",
+  "payload": {
+    "name": "Sukuna Microscope HUD (Demo)",
+    "description": "Opens the Sukuna Microscope HUD widget. Installed automatically with the plugin.",
+    "category": "utility",
+    "nodes": [
+      {
+        "id": "30d774a4-9430-4847-8ad3-b6627b0d5e90",
+        "type": "sukuna-microscope-hud",
+        "category": "widget",
+        "text": "Sukuna Microscope HUD",
+        "position": {
+          "x": 360,
+          "y": 180
+        },
+        "parameters": {
+          "startPreset": "detail",
+          "startMode": "natural"
+        }
+      }
+    ],
+    "edges": [],
+    "zoomLevel": 1,
+    "canvasOffsetX": 0,
+    "canvasOffsetY": 0,
+    "isTinyNodeMode": false,
+    "isShareable": false,
+    "customTools": []
+  },
+  "exported_at": "2026-07-08T17:55:56.136Z"
+}
