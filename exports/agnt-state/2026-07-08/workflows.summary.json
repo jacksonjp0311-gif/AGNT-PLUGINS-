@@ -1,0 +1,333 @@
+{
+  "workflows": [
+    {
+      "id": "141aebe7-3e7d-4dec-b710-981daef590b5",
+      "name": "ASF Governed Promotion Gate (Webhook)",
+      "category": "utility",
+      "description": "Webhook-triggered gating workflow: runs asf-inline-run, produces wound backlog tasks, and returns geometryUrl + summaryMarkdown for operator UI.",
+      "status": "listening",
+      "is_shareable": false,
+      "created_at": "2026-06-17 14:29:19",
+      "updated_at": "2026-06-17 14:32:50",
+      "node_count": 5,
+      "node_summary": [
+        {
+          "type": "webhook-listener",
+          "icon": "custom",
+          "label": "Trigger"
+        },
+        {
+          "type": "asf-inline-run",
+          "icon": "custom",
+          "label": "ASF"
+        },
+        {
+          "type": "execute-javascript",
+          "icon": "custom",
+          "label": "Gate"
+        },
+        {
+          "type": "open-url",
+          "icon": "custom",
+          "label": "OpenUI"
+        },
+        {
+          "type": "execute-javascript",
+          "icon": "custom",
+          "label": "Requested"
+        }
+      ]
+    },
+    {
+      "id": "8a6abe6d-b69c-4866-91f1-6d26a4faf0d9",
+      "name": "ASF Governed Evolution (Pause → Authorize → Continue)",
+      "category": "utility",
+      "description": "Stage A: run doctor + show authorize button. Stage B (after click): run asf-inline-run, open geometry UI, output wound backlog and gate decision.",
+      "status": "listening",
+      "is_shareable": false,
+      "created_at": "2026-06-17 14:38:49",
+      "updated_at": "2026-06-17 14:45:42",
+      "node_count": 6,
+      "node_summary": [
+        {
+          "type": "webhook-listener",
+          "icon": "custom",
+          "label": "Trigger"
+        },
+        {
+          "type": "asf-runtime-doctor",
+          "icon": "custom",
+          "label": "Doctor"
+        },
+        {
+          "type": "authorize-button",
+          "icon": "custom",
+          "label": "Authorize"
+        },
+        {
+          "type": "asf-inline-run",
+          "icon": "custom",
+          "label": "ASF"
+        },
+        {
+          "type": "execute-javascript",
+          "icon": "custom",
+          "label": "Gate"
+        },
+        {
+          "type": "open-url",
+          "icon": "custom",
+          "label": "OpenUI"
+        }
+      ]
+    },
+    {
+      "id": "ff21798d-f65b-4289-b564-9b1dc97176af",
+      "name": "Bridge: Rehydration → Ecosystem (Webhook)",
+      "category": "utility",
+      "description": "Explicit bridge workflow for the emergence chain: Rehydration -> Ecosystem. Trigger via webhook when plugin changes occur (manual or external). Produces an audit report to evolution_reports/bridge_runs/.",
+      "status": "listening",
+      "is_shareable": false,
+      "created_at": "2026-06-27 21:35:21",
+      "updated_at": "2026-06-27 21:35:21",
+      "node_count": 7,
+      "node_summary": [
+        {
+          "type": "webhook-listener",
+          "icon": "custom",
+          "label": "Webhook"
+        },
+        {
+          "type": "plugin-rehydration",
+          "icon": "custom",
+          "label": "Rehydrate"
+        },
+        {
+          "type": "ecosystem-status",
+          "icon": "custom",
+          "label": "Ecosystem"
+        },
+        {
+          "type": "emergence-detect",
+          "icon": "custom",
+          "label": "Emergence"
+        },
+        {
+          "type": "execute-javascript",
+          "icon": "custom",
+          "label": "Assemble"
+        },
+        {
+          "type": "file-system-operation",
+          "icon": "custom",
+          "label": "WriteLatest"
+        },
+        {
+          "type": "file-system-operation",
+          "icon": "custom",
+          "label": "Append"
+        }
+      ]
+    },
+    {
+      "id": "df7db723-927e-48b5-b01c-f58dbd7f3308",
+      "name": "Bridge: Trajectory → Ecosystem Health (Webhook)",
+      "category": "utility",
+      "description": "Explicit bridge workflow for chain: Trajectory -> Ecosystem Health. Trigger via webhook when degradation suspected. Writes a report under evolution_reports/bridge_runs/.",
+      "status": "listening",
+      "is_shareable": false,
+      "created_at": "2026-06-27 21:35:21",
+      "updated_at": "2026-06-27 21:35:21",
+      "node_count": 7,
+      "node_summary": [
+        {
+          "type": "webhook-listener",
+          "icon": "custom",
+          "label": "Webhook"
+        },
+        {
+          "type": "trajectory-analyze",
+          "icon": "custom",
+          "label": "Trajectory"
+        },
+        {
+          "type": "ecosystem-status",
+          "icon": "custom",
+          "label": "Ecosystem"
+        },
+        {
+          "type": "cold-storage-sync",
+          "icon": "custom",
+          "label": "ColdStorage"
+        },
+        {
+          "type": "execute-javascript",
+          "icon": "custom",
+          "label": "Assemble"
+        },
+        {
+          "type": "file-system-operation",
+          "icon": "custom",
+          "label": "WriteLatest"
+        },
+        {
+          "type": "file-system-operation",
+          "icon": "custom",
+          "label": "Append"
+        }
+      ]
+    },
+    {
+      "id": "5a9374cd-d7f6-478a-8323-4dc0c2eaedc5",
+      "name": "Bridge: NeuralForge → Ecosystem Feedback (Webhook)",
+      "category": "utility",
+      "description": "Bridge for chain: NeuralForge -> Ecosystem feedback loop. Currently records signals + runs ecosystem+emergence+cold-sync; extend later to call NeuralForge evolve hooks once realtime-hook is repaired.",
+      "status": "listening",
+      "is_shareable": false,
+      "created_at": "2026-06-27 21:35:21",
+      "updated_at": "2026-06-27 21:35:21",
+      "node_count": 7,
+      "node_summary": [
+        {
+          "type": "webhook-listener",
+          "icon": "custom",
+          "label": "Webhook"
+        },
+        {
+          "type": "ecosystem-status",
+          "icon": "custom",
+          "label": "Ecosystem"
+        },
+        {
+          "type": "emergence-detect",
+          "icon": "custom",
+          "label": "Emergence"
+        },
+        {
+          "type": "cold-storage-sync",
+          "icon": "custom",
+          "label": "ColdStorage"
+        },
+        {
+          "type": "execute-javascript",
+          "icon": "custom",
+          "label": "Assemble"
+        },
+        {
+          "type": "file-system-operation",
+          "icon": "custom",
+          "label": "WriteLatest"
+        },
+        {
+          "type": "file-system-operation",
+          "icon": "custom",
+          "label": "Append"
+        }
+      ]
+    },
+    {
+      "id": "5d04eedd-0c4e-46a2-8144-420cbd10d729",
+      "name": "Bridge: NeuralForge → Tessera → Triadix (Webhook, Stub)",
+      "category": "utility",
+      "description": "Creates the explicit chain bridge, but currently records tool availability + emits next steps. Activate once tessera tools are exposed to workflow engine and triadix stateFile path is known.",
+      "status": "listening",
+      "is_shareable": false,
+      "created_at": "2026-06-27 21:35:21",
+      "updated_at": "2026-06-27 21:35:21",
+      "node_count": 5,
+      "node_summary": [
+        {
+          "type": "webhook-listener",
+          "icon": "custom",
+          "label": "Webhook"
+        },
+        {
+          "type": "execute-javascript",
+          "icon": "custom",
+          "label": "CheckTools"
+        },
+        {
+          "type": "execute-javascript",
+          "icon": "custom",
+          "label": "Assemble"
+        },
+        {
+          "type": "file-system-operation",
+          "icon": "custom",
+          "label": "WriteLatest"
+        },
+        {
+          "type": "file-system-operation",
+          "icon": "custom",
+          "label": "Append"
+        }
+      ]
+    },
+    {
+      "id": "0a72f73b-6732-4aa8-ab7f-43a8d5cb17f9",
+      "name": "System Health & Error Analyzer",
+      "category": "system",
+      "description": "Fetches executions, errors, workflow statuses, and agent health. Performs real statistical analysis using SPC control limits, anomaly detection, and error classification. Produces a single consolidated health report.",
+      "status": "stopped",
+      "is_shareable": false,
+      "created_at": "2026-06-30 02:40:24",
+      "updated_at": "2026-06-30 02:40:24",
+      "node_count": 7,
+      "node_summary": [
+        {
+          "type": "trigger-timer",
+          "icon": "custom",
+          "label": "Timer 15m"
+        },
+        {
+          "type": "custom-api",
+          "icon": "custom",
+          "label": "Get Executions"
+        },
+        {
+          "type": "custom-api",
+          "icon": "custom",
+          "label": "Get Errors"
+        },
+        {
+          "type": "custom-api",
+          "icon": "custom",
+          "label": "Get Workflows"
+        },
+        {
+          "type": "custom-api",
+          "icon": "custom",
+          "label": "Get Agents"
+        },
+        {
+          "type": "execute-javascript",
+          "icon": "custom",
+          "label": "Analyze Health"
+        },
+        {
+          "type": "file-system-operation",
+          "icon": "custom",
+          "label": "Write Health Report"
+        }
+      ]
+    },
+    {
+      "id": "8df5a86a-8ca6-4775-8d8c-ab731c3653ad",
+      "name": "Sukuna Microscope HUD (Demo)",
+      "category": "utility",
+      "description": "Opens the Sukuna Microscope HUD widget. Installed automatically with the plugin.",
+      "status": "stopped",
+      "is_shareable": false,
+      "created_at": "2026-07-08 17:56:08",
+      "updated_at": "2026-07-08 17:56:08",
+      "node_count": 1,
+      "node_summary": [
+        {
+          "type": "sukuna-microscope-hud",
+          "icon": "custom",
+          "label": "Sukuna Microscope HUD"
+        }
+      ]
+    }
+  ]
+}

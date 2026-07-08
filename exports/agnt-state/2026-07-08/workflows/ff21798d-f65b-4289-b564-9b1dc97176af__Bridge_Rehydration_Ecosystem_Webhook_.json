@@ -1,0 +1,183 @@
+{
+  "id": "ff21798d-f65b-4289-b564-9b1dc97176af",
+  "user_id": "3998a258-f90f-4fb3-a0cc-0ff830e12773",
+  "workflow": {
+    "name": "Bridge: Rehydration → Ecosystem (Webhook)",
+    "description": "Explicit bridge workflow for the emergence chain: Rehydration -> Ecosystem. Trigger via webhook when plugin changes occur (manual or external). Produces an audit report to evolution_reports/bridge_runs/.",
+    "category": "utility",
+    "isShareable": false,
+    "nodes": [
+      {
+        "id": "b1-wh",
+        "type": "webhook-listener",
+        "category": "trigger",
+        "text": "Webhook",
+        "position": {
+          "x": 100,
+          "y": 160
+        },
+        "parameters": {
+          "method": "POST",
+          "authType": "None",
+          "responseMode": "Wait for Result",
+          "responseContentType": "application/json",
+          "responseBody": "{\"success\": true, \"report\": \"{{WriteLatest.result}}\"}"
+        }
+      },
+      {
+        "id": "b1-rehyd",
+        "type": "plugin-rehydration",
+        "category": "utility",
+        "text": "Rehydrate",
+        "position": {
+          "x": 340,
+          "y": 80
+        },
+        "parameters": {
+          "mode": "scan",
+          "include_source": false,
+          "output_format": "markdown"
+        }
+      },
+      {
+        "id": "b1-eco",
+        "type": "ecosystem-status",
+        "category": "utility",
+        "text": "Ecosystem",
+        "position": {
+          "x": 340,
+          "y": 220
+        },
+        "parameters": {
+          "include_details": false,
+          "filter": "ecosystem"
+        }
+      },
+      {
+        "id": "b1-emerg",
+        "type": "emergence-detect",
+        "category": "utility",
+        "text": "Emergence",
+        "position": {
+          "x": 580,
+          "y": 160
+        },
+        "parameters": {
+          "analysis_depth": "deep",
+          "include_recommendations": true
+        }
+      },
+      {
+        "id": "b1-join",
+        "type": "execute-javascript",
+        "category": "utility",
+        "text": "Assemble",
+        "position": {
+          "x": 820,
+          "y": 160
+        },
+        "parameters": {
+          "code": "const stamp = new Date().toISOString();\nconst parts = [];\nparts.push('# Bridge Run: Rehydration → Ecosystem');\nparts.push('');\nparts.push('> ' + stamp);\nparts.push('');\nparts.push('## Rehydration');\nparts.push('');\nparts.push(String({{Rehydrate.report}}||''));\nparts.push('');\nparts.push('## Ecosystem');\nparts.push('');\nparts.push(String({{Ecosystem.report}}||''));\nparts.push('');\nparts.push('## Emergence');\nparts.push('');\nparts.push(String({{Emergence.report}}||''));\nreturn { stamp, markdown: parts.join('\n') };"
+        }
+      },
+      {
+        "id": "b1-write",
+        "type": "file-system-operation",
+        "category": "utility",
+        "text": "WriteLatest",
+        "position": {
+          "x": 1060,
+          "y": 120
+        },
+        "parameters": {
+          "rootDirectory": "C:\\Users\\jacks\\OneDrive\\Desktop\\agnt-evo",
+          "operation": "writeFile",
+          "path": "evolution_reports/bridge_runs/rehydration_ecosystem_latest.md",
+          "content": "{{Assemble.result.markdown}}\n"
+        }
+      },
+      {
+        "id": "b1-append",
+        "type": "file-system-operation",
+        "category": "utility",
+        "text": "Append",
+        "position": {
+          "x": 1060,
+          "y": 220
+        },
+        "parameters": {
+          "rootDirectory": "C:\\Users\\jacks\\OneDrive\\Desktop\\agnt-evo",
+          "operation": "appendFile",
+          "path": "evolution_reports/bridge_runs/rehydration_ecosystem_history.md",
+          "content": "\n\n---\n\n{{Assemble.result.markdown}}\n"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e1",
+        "start": {
+          "id": "b1-wh"
+        },
+        "end": {
+          "id": "b1-rehyd"
+        },
+        "condition": "always"
+      },
+      {
+        "id": "e2",
+        "start": {
+          "id": "b1-rehyd"
+        },
+        "end": {
+          "id": "b1-eco"
+        },
+        "condition": "always"
+      },
+      {
+        "id": "e3",
+        "start": {
+          "id": "b1-eco"
+        },
+        "end": {
+          "id": "b1-emerg"
+        },
+        "condition": "always"
+      },
+      {
+        "id": "e4",
+        "start": {
+          "id": "b1-emerg"
+        },
+        "end": {
+          "id": "b1-join"
+        },
+        "condition": "always"
+      },
+      {
+        "id": "e5",
+        "start": {
+          "id": "b1-join"
+        },
+        "end": {
+          "id": "b1-write"
+        },
+        "condition": "always"
+      },
+      {
+        "id": "e6",
+        "start": {
+          "id": "b1-write"
+        },
+        "end": {
+          "id": "b1-append"
+        },
+        "condition": "always"
+      }
+    ],
+    "id": "ff21798d-f65b-4289-b564-9b1dc97176af"
+  },
+  "created_at": "2026-06-27 21:35:21",
+  "updated_at": "2026-06-27 21:35:21",
+  "is_shareable": false
+}

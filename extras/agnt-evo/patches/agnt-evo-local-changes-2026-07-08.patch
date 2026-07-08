@@ -1,0 +1,55 @@
+diff --git a/START_AGNT_LOCAL_APP.ps1 b/START_AGNT_LOCAL_APP.ps1
+index a163f1b0..b9ad7cb7 100644
+--- a/START_AGNT_LOCAL_APP.ps1
++++ b/START_AGNT_LOCAL_APP.ps1
+@@ -1,6 +1,8 @@
+ ﻿$ErrorActionPreference = "Stop"
+ 
+ $RepoRoot = "C:\Users\jacks\OneDrive\Desktop\agnt-evo"
++$Frontend = Join-Path $RepoRoot "frontend"
++$FrontendIndex = Join-Path $Frontend "dist\index.html"
+ Set-Location $RepoRoot
+ 
+ Write-Host ""
+@@ -28,4 +30,17 @@ Get-CimInstance Win32_Process | Where-Object {
+     } catch {}
+ }
+ 
++if (-not (Test-Path $FrontendIndex)) {
++    Write-Host "Frontend build missing; building frontend/dist..." -ForegroundColor Yellow
++    Push-Location $Frontend
++    try {
++        if (-not (Test-Path "node_modules")) {
++            npm install
++        }
++        npm run build
++    } finally {
++        Pop-Location
++    }
++}
++
+ npm run start
+diff --git a/scripts/sync-plugins.bat b/scripts/sync-plugins.bat
+index 72d838cb..75215c7a 100644
+--- a/scripts/sync-plugins.bat
++++ b/scripts/sync-plugins.bat
+@@ -5,13 +5,11 @@ echo [sync-push] Dev: C:\Users\jacks\OneDrive\Desktop\agnt-evo\backend\plugins\d
+ echo [sync-push] Repo: C:\Users\jacks\OneDrive\Desktop\AGNT-PLUGINS
+ cd /d "C:\Users\jacks\OneDrive\Desktop\AGNT-PLUGINS"
+ git pull origin main
+-if not exist "src\hydra-injector" mkdir "src\hydra-injector"
+-xcopy /s /y "C:\Users\jacks\OneDrive\Desktop\agnt-evo\backend\plugins\dev\hydra-injector\*.*" "src\hydra-injector\"
+-if not exist "src\neuralforge-smart-tool" mkdir "src\neuralforge-smart-tool"
+-xcopy /s /y "C:\Users\jacks\OneDrive\Desktop\agnt-evo\backend\plugins\dev\neuralforge-smart-tool\*.*" "src\neuralforge-smart-tool\"
+-if not exist "src\system-coherence-monitor" mkdir "src\system-coherence-monitor"
+-xcopy /s /y "C:\Users\jacks\OneDrive\Desktop\agnt-evo\backend\plugins\dev\system-coherence-monitor\*.*" "src\system-coherence-monitor\"
++if not exist "src\browserpilot-toolbox" mkdir "src\browserpilot-toolbox"
++xcopy /s /y "C:\Users\jacks\OneDrive\Desktop\agnt-evo\backend\plugins\dev\browserpilot-toolbox\*.*" "src\browserpilot-toolbox\"
++if not exist "src\sukuna-microscope-lab" mkdir "src\sukuna-microscope-lab"
++xcopy /s /y "C:\Users\jacks\OneDrive\Desktop\agnt-evo\backend\plugins\dev\sukuna-microscope-lab\*.*" "src\sukuna-microscope-lab\"
+ git add src/
+-git commit -m "chore: sync evolution updates [2026-06-27T21-18-15]"
++git commit -m "chore: sync evolution updates [2026-07-08T20-50-51]"
+ git push origin main
+ echo [sync-push] Done.
+\ No newline at end of file

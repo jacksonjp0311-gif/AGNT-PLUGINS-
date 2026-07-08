@@ -1,0 +1,181 @@
+{
+  "id": "5a9374cd-d7f6-478a-8323-4dc0c2eaedc5",
+  "user_id": "3998a258-f90f-4fb3-a0cc-0ff830e12773",
+  "workflow": {
+    "name": "Bridge: NeuralForge → Ecosystem Feedback (Webhook)",
+    "description": "Bridge for chain: NeuralForge -> Ecosystem feedback loop. Currently records signals + runs ecosystem+emergence+cold-sync; extend later to call NeuralForge evolve hooks once realtime-hook is repaired.",
+    "category": "utility",
+    "isShareable": false,
+    "nodes": [
+      {
+        "id": "b3-wh",
+        "type": "webhook-listener",
+        "category": "trigger",
+        "text": "Webhook",
+        "position": {
+          "x": 100,
+          "y": 160
+        },
+        "parameters": {
+          "method": "POST",
+          "authType": "None",
+          "responseMode": "Wait for Result",
+          "responseContentType": "application/json",
+          "responseBody": "{\"success\": true, \"report\": \"{{WriteLatest.result}}\"}"
+        }
+      },
+      {
+        "id": "b3-eco",
+        "type": "ecosystem-status",
+        "category": "utility",
+        "text": "Ecosystem",
+        "position": {
+          "x": 340,
+          "y": 80
+        },
+        "parameters": {
+          "include_details": false,
+          "filter": "ecosystem"
+        }
+      },
+      {
+        "id": "b3-emerg",
+        "type": "emergence-detect",
+        "category": "utility",
+        "text": "Emergence",
+        "position": {
+          "x": 340,
+          "y": 240
+        },
+        "parameters": {
+          "analysis_depth": "deep",
+          "include_recommendations": true
+        }
+      },
+      {
+        "id": "b3-cold",
+        "type": "cold-storage-sync",
+        "category": "utility",
+        "text": "ColdStorage",
+        "position": {
+          "x": 580,
+          "y": 160
+        },
+        "parameters": {
+          "mode": "status"
+        }
+      },
+      {
+        "id": "b3-join",
+        "type": "execute-javascript",
+        "category": "utility",
+        "text": "Assemble",
+        "position": {
+          "x": 820,
+          "y": 160
+        },
+        "parameters": {
+          "code": "const stamp = new Date().toISOString();\nconst parts=[];\nparts.push('# Bridge Run: NeuralForge → Ecosystem Feedback');\nparts.push('');\nparts.push('> ' + stamp);\nparts.push('');\nparts.push('## Note');\nparts.push('This bridge is operating in **observability-only** mode until neuralfork-realtime-hook is repaired.');\nparts.push('');\nparts.push('## Ecosystem');\nparts.push(String({{Ecosystem.report}}||''));\nparts.push('');\nparts.push('## Emergence');\nparts.push(String({{Emergence.report}}||''));\nparts.push('');\nparts.push('## Cold Storage');\nparts.push(String({{ColdStorage.report}}||''));\nreturn { stamp, markdown: parts.join('\n') };"
+        }
+      },
+      {
+        "id": "b3-write",
+        "type": "file-system-operation",
+        "category": "utility",
+        "text": "WriteLatest",
+        "position": {
+          "x": 1060,
+          "y": 120
+        },
+        "parameters": {
+          "rootDirectory": "C:\\Users\\jacks\\OneDrive\\Desktop\\agnt-evo",
+          "operation": "writeFile",
+          "path": "evolution_reports/bridge_runs/nf_ecosystem_latest.md",
+          "content": "{{Assemble.result.markdown}}\n"
+        }
+      },
+      {
+        "id": "b3-append",
+        "type": "file-system-operation",
+        "category": "utility",
+        "text": "Append",
+        "position": {
+          "x": 1060,
+          "y": 220
+        },
+        "parameters": {
+          "rootDirectory": "C:\\Users\\jacks\\OneDrive\\Desktop\\agnt-evo",
+          "operation": "appendFile",
+          "path": "evolution_reports/bridge_runs/nf_ecosystem_history.md",
+          "content": "\n\n---\n\n{{Assemble.result.markdown}}\n"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e1",
+        "start": {
+          "id": "b3-wh"
+        },
+        "end": {
+          "id": "b3-eco"
+        },
+        "condition": "always"
+      },
+      {
+        "id": "e2",
+        "start": {
+          "id": "b3-eco"
+        },
+        "end": {
+          "id": "b3-emerg"
+        },
+        "condition": "always"
+      },
+      {
+        "id": "e3",
+        "start": {
+          "id": "b3-emerg"
+        },
+        "end": {
+          "id": "b3-cold"
+        },
+        "condition": "always"
+      },
+      {
+        "id": "e4",
+        "start": {
+          "id": "b3-cold"
+        },
+        "end": {
+          "id": "b3-join"
+        },
+        "condition": "always"
+      },
+      {
+        "id": "e5",
+        "start": {
+          "id": "b3-join"
+        },
+        "end": {
+          "id": "b3-write"
+        },
+        "condition": "always"
+      },
+      {
+        "id": "e6",
+        "start": {
+          "id": "b3-write"
+        },
+        "end": {
+          "id": "b3-append"
+        },
+        "condition": "always"
+      }
+    ],
+    "id": "5a9374cd-d7f6-478a-8323-4dc0c2eaedc5"
+  },
+  "created_at": "2026-06-27 21:35:21",
+  "updated_at": "2026-06-27 21:35:21",
+  "is_shareable": false
+}

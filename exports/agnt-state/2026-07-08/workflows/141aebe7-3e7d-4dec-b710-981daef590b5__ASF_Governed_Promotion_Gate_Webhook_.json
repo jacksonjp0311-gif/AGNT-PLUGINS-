@@ -1,0 +1,135 @@
+{
+  "id": "141aebe7-3e7d-4dec-b710-981daef590b5",
+  "user_id": "3998a258-f90f-4fb3-a0cc-0ff830e12773",
+  "workflow": {
+    "id": "141aebe7-3e7d-4dec-b710-981daef590b5",
+    "name": "ASF Governed Promotion Gate (Webhook)",
+    "description": "Webhook-triggered gating workflow: runs asf-inline-run, produces wound backlog tasks, and returns geometryUrl + summaryMarkdown for operator UI.",
+    "category": "utility",
+    "isShareable": false,
+    "nodes": [
+      {
+        "id": "5e385104-1bbd-45ce-b50a-906a204870f0",
+        "type": "webhook-listener",
+        "category": "trigger",
+        "text": "Trigger",
+        "position": {
+          "x": 120,
+          "y": 120
+        },
+        "parameters": {
+          "method": "POST",
+          "authType": "None",
+          "responseMode": "Immediate"
+        }
+      },
+      {
+        "id": "3e529c95-dda8-423f-a0df-d29b2e563fd9",
+        "type": "asf-inline-run",
+        "category": "action",
+        "text": "ASF",
+        "position": {
+          "x": 520,
+          "y": 120
+        },
+        "parameters": {
+          "allowWrites": "{{Trigger.body.allowWrites}}",
+          "repoRoot": "{{Trigger.body.repoRoot}}",
+          "autoFetchRepo": "{{Trigger.body.autoFetchRepo}}",
+          "updateRepo": "{{Trigger.body.updateRepo}}",
+          "installSource": "{{Trigger.body.installSource}}",
+          "runTests": "{{Trigger.body.runTests}}",
+          "geometryArtifacts": "{{Trigger.body.geometryArtifacts}}",
+          "launchGeometryServer": "{{Trigger.body.launchGeometryServer}}",
+          "geometryHost": "{{Trigger.body.geometryHost}}",
+          "geometryPort": "{{Trigger.body.geometryPort}}",
+          "autoPortOnConflict": "{{Trigger.body.autoPortOnConflict}}",
+          "pythonExe": "{{Trigger.body.pythonExe}}",
+          "timeoutSeconds": "{{Trigger.body.timeoutSeconds}}"
+        }
+      },
+      {
+        "id": "3b6d8124-3fdc-4626-b239-c6ecdbaa15d6",
+        "type": "execute-javascript",
+        "category": "utility",
+        "text": "Gate",
+        "position": {
+          "x": 920,
+          "y": 120
+        },
+        "parameters": {
+          "code": "const requested = String({{Requested.outputs.requestedAction}} || '').trim();\nconst blocked = Array.isArray(inputData?.blockedActions) ? inputData.blockedActions : [];\nconst permitted = Array.isArray(inputData?.permittedActions) ? inputData.permittedActions : [];\nconst missing = Array.isArray(inputData?.missingGates) ? inputData.missingGates : [];\nconst allowed = requested ? !blocked.includes(requested) : true;\nconst tasks = missing.map(g => ({ title: `Acquire evidence for ${g.gate_id || g.gate_type}`, next_step: g.next_step, required_evidence: g.required_evidence, blocks_actions: g.blocks_actions }));\nreturn { requestedAction: requested || null, allowed, blockedActions: blocked, permittedActions: permitted, missingGates: missing, woundBacklog: tasks, geometryUrl: inputData?.geometryUrl || null, summaryMarkdown: inputData?.summaryMarkdown || null };"
+        }
+      },
+      {
+        "id": "d3a1c598-f138-47c1-be65-bb67fa0cc7ee",
+        "type": "open-url",
+        "category": "utility",
+        "text": "OpenUI",
+        "position": {
+          "x": 1320,
+          "y": 120
+        },
+        "parameters": {
+          "url": "{{ASF.geometryUrl}}",
+          "embed": "true",
+          "height": 720
+        }
+      },
+      {
+        "id": "ba82723f-ba19-4074-89a6-65b51bd40b29",
+        "type": "execute-javascript",
+        "category": "utility",
+        "text": "Requested",
+        "position": {
+          "x": 320,
+          "y": 280
+        },
+        "parameters": {
+          "code": "const body = inputData && inputData.body ? inputData.body : {};\nreturn { requestedAction: body.requestedAction || null, repoRoot: body.repoRoot || null, allowWrites: body.allowWrites || null };"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "6b78b95a-885c-4c70-9da8-9cc3b5153217",
+        "start": {
+          "id": "5e385104-1bbd-45ce-b50a-906a204870f0"
+        },
+        "end": {
+          "id": "ba82723f-ba19-4074-89a6-65b51bd40b29"
+        }
+      },
+      {
+        "id": "34de823f-4f98-44db-84b4-a1cefc235834",
+        "start": {
+          "id": "ba82723f-ba19-4074-89a6-65b51bd40b29"
+        },
+        "end": {
+          "id": "3e529c95-dda8-423f-a0df-d29b2e563fd9"
+        }
+      },
+      {
+        "id": "786eb95b-b59c-4c42-98c6-66a7e53c298d",
+        "start": {
+          "id": "3e529c95-dda8-423f-a0df-d29b2e563fd9"
+        },
+        "end": {
+          "id": "3b6d8124-3fdc-4626-b239-c6ecdbaa15d6"
+        }
+      },
+      {
+        "id": "cab69e33-6e89-4d18-96cf-49ba846bf304",
+        "start": {
+          "id": "3b6d8124-3fdc-4626-b239-c6ecdbaa15d6"
+        },
+        "end": {
+          "id": "d3a1c598-f138-47c1-be65-bb67fa0cc7ee"
+        }
+      }
+    ]
+  },
+  "created_at": "2026-06-17 14:29:19",
+  "updated_at": "2026-06-17 14:32:50",
+  "is_shareable": false
+}

@@ -1,0 +1,133 @@
+{
+  "id": "5d04eedd-0c4e-46a2-8144-420cbd10d729",
+  "user_id": "3998a258-f90f-4fb3-a0cc-0ff830e12773",
+  "workflow": {
+    "name": "Bridge: NeuralForge → Tessera → Triadix (Webhook, Stub)",
+    "description": "Creates the explicit chain bridge, but currently records tool availability + emits next steps. Activate once tessera tools are exposed to workflow engine and triadix stateFile path is known.",
+    "category": "utility",
+    "isShareable": false,
+    "nodes": [
+      {
+        "id": "b4-wh",
+        "type": "webhook-listener",
+        "category": "trigger",
+        "text": "Webhook",
+        "position": {
+          "x": 100,
+          "y": 160
+        },
+        "parameters": {
+          "method": "POST",
+          "authType": "None",
+          "responseMode": "Wait for Result",
+          "responseContentType": "application/json",
+          "responseBody": "{\"success\": true, \"report\": \"{{WriteLatest.result}}\"}"
+        }
+      },
+      {
+        "id": "b4-check",
+        "type": "execute-javascript",
+        "category": "utility",
+        "text": "CheckTools",
+        "position": {
+          "x": 340,
+          "y": 160
+        },
+        "parameters": {
+          "code": "const API='http://localhost:3333/api';\nasync function fetchJSON(ep){\n  const r=await fetch(API+ep,{headers:{'Authorization':'Bearer '+process.env.AGNT_AUTH_TOKEN,'Content-Type':'application/json'}});\n  return r.json();\n}\nconst data = await fetchJSON('/tools/orchestrator-tools');\nconst tools = data.tools || [];\nconst hasTessera = tools.some(t=>/tessera/i.test(t.id) || /tessera/i.test(t.title));\nconst hasTriadixGov = tools.some(t=>/triadix/i.test(t.id) && /govern/i.test(t.id+t.title));\nconst hasTriadixStatus = tools.some(t=>t.id==='triadix_status' || t.id==='triadix_health_report');\nreturn { hasTessera, hasTriadixGov, hasTriadixStatus, toolCount: tools.length };"
+        }
+      },
+      {
+        "id": "b4-join",
+        "type": "execute-javascript",
+        "category": "utility",
+        "text": "Assemble",
+        "position": {
+          "x": 580,
+          "y": 160
+        },
+        "parameters": {
+          "code": "const stamp = new Date().toISOString();\nconst c = {{CheckTools.result}} || {};\nconst parts=[];\nparts.push('# Bridge Run: NeuralForge → Tessera → Triadix (Stub)');\nparts.push('');\nparts.push('> ' + stamp);\nparts.push('');\nparts.push('## Tool availability');\nparts.push('');\nparts.push('- hasTessera: ' + String(c.hasTessera));\nparts.push('- hasTriadixGov: ' + String(c.hasTriadixGov));\nparts.push('- hasTriadixStatus/HealthReport: ' + String(c.hasTriadixStatus));\nparts.push('');\nparts.push('## Next steps');\nparts.push('');\nparts.push('1) Ensure Tessera tools are exposed to workflows (and not just plugin installed).');\nparts.push('2) Provide or discover triadix ledger_state.json path, then wire triadix-health-report node.');\nparts.push('3) Repair neuralfork-realtime-hook to produce anomaly events that trigger this bridge.');\nreturn { stamp, markdown: parts.join('\\n') };"
+        }
+      },
+      {
+        "id": "b4-write",
+        "type": "file-system-operation",
+        "category": "utility",
+        "text": "WriteLatest",
+        "position": {
+          "x": 820,
+          "y": 120
+        },
+        "parameters": {
+          "rootDirectory": "C:\\Users\\jacks\\OneDrive\\Desktop\\agnt-evo",
+          "operation": "writeFile",
+          "path": "evolution_reports/bridge_runs/nf_tessera_triadix_latest.md",
+          "content": "{{Assemble.result.markdown}}\n"
+        }
+      },
+      {
+        "id": "b4-append",
+        "type": "file-system-operation",
+        "category": "utility",
+        "text": "Append",
+        "position": {
+          "x": 820,
+          "y": 220
+        },
+        "parameters": {
+          "rootDirectory": "C:\\Users\\jacks\\OneDrive\\Desktop\\agnt-evo",
+          "operation": "appendFile",
+          "path": "evolution_reports/bridge_runs/nf_tessera_triadix_history.md",
+          "content": "\n\n---\n\n{{Assemble.result.markdown}}\n"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e1",
+        "start": {
+          "id": "b4-wh"
+        },
+        "end": {
+          "id": "b4-check"
+        },
+        "condition": "always"
+      },
+      {
+        "id": "e2",
+        "start": {
+          "id": "b4-check"
+        },
+        "end": {
+          "id": "b4-join"
+        },
+        "condition": "always"
+      },
+      {
+        "id": "e3",
+        "start": {
+          "id": "b4-join"
+        },
+        "end": {
+          "id": "b4-write"
+        },
+        "condition": "always"
+      },
+      {
+        "id": "e4",
+        "start": {
+          "id": "b4-write"
+        },
+        "end": {
+          "id": "b4-append"
+        },
+        "condition": "always"
+      }
+    ],
+    "id": "5d04eedd-0c4e-46a2-8144-420cbd10d729"
+  },
+  "created_at": "2026-06-27 21:35:21",
+  "updated_at": "2026-06-27 21:35:21",
+  "is_shareable": false
+}

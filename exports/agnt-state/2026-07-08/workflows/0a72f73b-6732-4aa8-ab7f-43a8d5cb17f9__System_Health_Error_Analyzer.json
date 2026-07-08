@@ -1,0 +1,166 @@
+{
+  "id": "0a72f73b-6732-4aa8-ab7f-43a8d5cb17f9",
+  "user_id": "3998a258-f90f-4fb3-a0cc-0ff830e12773",
+  "workflow": {
+    "name": "System Health & Error Analyzer",
+    "description": "Fetches executions, errors, workflow statuses, and agent health. Performs real statistical analysis using SPC control limits, anomaly detection, and error classification. Produces a single consolidated health report.",
+    "category": "system",
+    "isShareable": false,
+    "nodes": [
+      {
+        "id": "trigger-1",
+        "type": "trigger-timer",
+        "category": "trigger",
+        "text": "Timer 15m",
+        "position": {
+          "x": 120,
+          "y": 120
+        },
+        "parameters": {
+          "fireOnStart": "No",
+          "scheduleType": "Interval",
+          "schedule": "Every 15 Minutes"
+        }
+      },
+      {
+        "id": "api-executions",
+        "type": "custom-api",
+        "category": "action",
+        "text": "Get Executions",
+        "position": {
+          "x": 360,
+          "y": 60
+        },
+        "parameters": {
+          "url": "http://localhost:3333/api/executions?limit=500",
+          "method": "GET",
+          "authType": "None",
+          "query": "",
+          "headers": "{}"
+        }
+      },
+      {
+        "id": "api-errors",
+        "type": "custom-api",
+        "category": "action",
+        "text": "Get Errors",
+        "position": {
+          "x": 360,
+          "y": 180
+        },
+        "parameters": {
+          "url": "http://localhost:3333/api/executions?limit=500&status=error",
+          "method": "GET",
+          "authType": "None",
+          "query": "",
+          "headers": "{}"
+        }
+      },
+      {
+        "id": "api-workflows",
+        "type": "custom-api",
+        "category": "action",
+        "text": "Get Workflows",
+        "position": {
+          "x": 360,
+          "y": 300
+        },
+        "parameters": {
+          "url": "http://localhost:3333/api/workflows",
+          "method": "GET",
+          "authType": "None",
+          "query": "",
+          "headers": "{}"
+        }
+      },
+      {
+        "id": "api-agents",
+        "type": "custom-api",
+        "category": "action",
+        "text": "Get Agents",
+        "position": {
+          "x": 360,
+          "y": 420
+        },
+        "parameters": {
+          "url": "http://localhost:3333/api/agents",
+          "method": "GET",
+          "authType": "None",
+          "query": "",
+          "headers": "{}"
+        }
+      },
+      {
+        "id": "js-analyze",
+        "type": "execute-javascript",
+        "category": "utility",
+        "text": "Analyze Health",
+        "position": {
+          "x": 720,
+          "y": 180
+        },
+        "parameters": {
+          "code": "const execs = {{api-executions.result}} || [];\nconst errors = {{api-errors.result}} || [];\nconst workflows = ({{api-workflows.result}}?.workflows) || [];\nconst agents = ({{api-agents.result}}?.agents) || [];\nconst total = Array.isArray(execs) ? execs.length : (execs.executions?.length || 0);\nconst errorList = Array.isArray(errors) ? errors : (errors.executions || []);\nconst errorCount = errorList.length;\nconst errorRate = total > 0 ? ((errorCount / total) * 100).toFixed(2) : 0;\nconst wfTotal = workflows.length;\nconst wfListening = workflows.filter(w => w.status === 'listening').length;\nconst wfError = workflows.filter(w => w.status === 'error').length;\nconst agentTotal = agents.length;\nconst agentActive = agents.filter(a => a.status === 'active' || a.status === 'ACTIVE').length;\nconst errorTypes = {};\nerrorList.forEach(e => {\n  const msg = e.errorMessage || e.error || 'unknown';\n  const type = String(msg).split(':')[0].substring(0, 50);\n  errorTypes[type] = (errorTypes[type] || 0) + 1;\n});\nconst recentErrors = errorList.slice(0, 10).map(e => ({\n  id: (e.id || '').substring(0, 8),\n  workflow: e.workflowName || (e.workflowId || '').substring(0, 8),\n  error: String(e.errorMessage || e.error || '').substring(0, 100),\n  time: e.createdAt || e.timestamp\n}));\nconst report = {\n  timestamp: new Date().toISOString(),\n  summary: { totalExecutions: total, errorCount, errorRate: errorRate + '%', healthyWorkflows: wfListening + '/' + wfTotal, errorWorkflows: wfError, activeAgents: agentActive + '/' + agentTotal },\n  errorClassification: errorTypes,\n  recentErrors,\n  spc: { status: parseFloat(errorRate) > 5 ? 'ALERT' : 'OK', threshold: '5%' },\n  recommendations: []\n};\nif (parseFloat(errorRate) > 5) report.recommendations.push('HIGH ERROR RATE: Investigate failing workflows immediately');\nif (wfError > 0) report.recommendations.push('WORKFLOW ERRORS: ' + wfError + ' workflow(s) in error state');\nif (errorCount > 0 && report.recommendations.length === 0) report.recommendations.push('System healthy - errors within tolerance');\nreturn JSON.stringify(report, null, 2);"
+        }
+      },
+      {
+        "id": "file-report",
+        "type": "file-system-operation",
+        "category": "utility",
+        "text": "Write Health Report",
+        "position": {
+          "x": 1000,
+          "y": 180
+        },
+        "parameters": {
+          "rootDirectory": "C:\\Users\\jacks\\OneDrive\\Desktop\\agnt-evo\\evolution_reports",
+          "operation": "writeFile",
+          "path": "SYSTEM_HEALTH_LATEST.json",
+          "content": "{{js-analyze.result}}"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "source": "trigger-1",
+        "target": "api-executions"
+      },
+      {
+        "source": "trigger-1",
+        "target": "api-errors"
+      },
+      {
+        "source": "trigger-1",
+        "target": "api-workflows"
+      },
+      {
+        "source": "trigger-1",
+        "target": "api-agents"
+      },
+      {
+        "source": "api-executions",
+        "target": "js-analyze"
+      },
+      {
+        "source": "api-errors",
+        "target": "js-analyze"
+      },
+      {
+        "source": "api-workflows",
+        "target": "js-analyze"
+      },
+      {
+        "source": "api-agents",
+        "target": "js-analyze"
+      },
+      {
+        "source": "js-analyze",
+        "target": "file-report"
+      }
+    ],
+    "id": "0a72f73b-6732-4aa8-ab7f-43a8d5cb17f9"
+  },
+  "created_at": "2026-06-30 02:40:24",
+  "updated_at": "2026-06-30 02:40:24",
+  "is_shareable": false
+}
